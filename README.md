@@ -1,15 +1,13 @@
-# [Sabari-Blog](https://sabari-devconn.herokuapp.com/)
+# Sabari-Blog
 
 > Create your own Profile/Portfolio, share your own thoughts via posts, like or comment other posts. And share your experience education with everyone.
 
 <h1 align="center">
-<a href="https://sabari-devconn.herokuapp.com/">
 <img src="https://github.com/Sabarinathan07/BLOG-MERN/blob/master/Screenshots/1.png?raw=true" />
-</h1></a>
+</h1>
 
 This is a MERN stack application. It is a small social network app that includes authentication, profiles and forum posts.
 
-View a live demo of this project on [Heroku](https://sabari-devconn.herokuapp.com/)
 
 ---
 # Screenshots
